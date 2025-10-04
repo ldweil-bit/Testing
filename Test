@@ -1,0 +1,3 @@
+degree3 = "AS"
+degree3 = "AAS"
+print(degree3)
